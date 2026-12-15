@@ -1,0 +1,5 @@
+model,best_params,cv_rmse,test_r2,test_rmse,test_mae
+Random Forest,"{'reg__max_depth': None, 'reg__min_samples_leaf': 1, 'reg__n_estimators': 300}",70.97,0.9628,84.579,48.607
+Gradient Boosting,"{'reg__learning_rate': 0.1, 'reg__max_depth': 2, 'reg__n_estimators': 300}",62.403,0.9898,44.304,30.117
+Polynomial Ridge (log target),{'regressor__reg__alpha': 10},72.511,0.9447,103.165,48.696
+SVR (RBF),"{'reg__C': 1000, 'reg__gamma': 0.01}",57.265,0.9529,95.184,44.557

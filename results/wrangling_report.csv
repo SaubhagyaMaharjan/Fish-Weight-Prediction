@@ -1,0 +1,8 @@
+,value
+rows_raw,159
+missing_values,0
+duplicate_rows,0
+rows_with_nonpositive_weight,1
+rows_clean,158
+species_counts,"{'Perch': 56, 'Bream': 35, 'Roach': 19, 'Pike': 17, 'Smelt': 14, 'Parkki': 11, 'Whitefish': 6}"
+iqr_outliers,"{'Length1': 3, 'Length2': 3, 'Length3': 1, 'Height': 0, 'Width': 0, 'Weight': 3}"
